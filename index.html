@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16070e">
+  <title>Для тебя</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="garden" aria-label="Роза для тебя">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="particles" aria-hidden="true"></div>
+    <h1>для тебя<span class="cursor">|</span></h1>
+    <div class="rose-stage">
+      <svg class="rose" viewBox="0 0 600 850" role="img" aria-label="Раскрывающаяся красная роза">
+        <defs>
+          <radialGradient id="petal" cx="38%" cy="35%" r="75%">
+            <stop offset="0" stop-color="#df6769"/>
+            <stop offset=".22" stop-color="#bd3040"/>
+            <stop offset=".58" stop-color="#801321"/>
+            <stop offset="1" stop-color="#410812"/>
+          </radialGradient>
+          <radialGradient id="innerPetal" cx="40%" cy="32%" r="75%">
+            <stop offset="0" stop-color="#e88678"/>
+            <stop offset=".3" stop-color="#c63b48"/>
+            <stop offset=".72" stop-color="#871526"/>
+            <stop offset="1" stop-color="#4a0914"/>
+          </radialGradient>
+          <linearGradient id="vein" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#ffb5a0" stop-opacity="0"/>
+            <stop offset=".52" stop-color="#ffc0a6" stop-opacity=".42"/>
+            <stop offset="1" stop-color="#ffb5a0" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+            <stop stop-color="#102719"/>
+            <stop offset=".48" stop-color="#55804a"/>
+            <stop offset="1" stop-color="#172c20"/>
+          </linearGradient>
+          <filter id="soft-shadow" x="-40%" y="-40%" width="180%" height="180%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="blur"/>
+            <feOffset dy="12" result="offset"/>
+            <feComponentTransfer><feFuncA type="linear" slope=".38"/></feComponentTransfer>
+            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+            <feGaussianBlur stdDeviation="20"/>
+          </filter>
+        </defs>
+        <ellipse class="rose-glow" cx="300" cy="368" rx="205" ry="176"/>
+        <g class="stem-group">
+          <path class="stem" d="M302 370 C292 483 318 600 294 795" fill="none" stroke="url(#stem)" stroke-width="16" stroke-linecap="round"/>
+          <path class="leaf" d="M302 553 C227 477 146 487 123 517 C175 580 245 582 302 553Z"/>
+          <path class="leaf" d="M301 637 C359 557 442 541 478 570 C450 642 376 672 301 637Z"/>
+          <path class="leaf-vein" d="M302 553 C242 534 186 519 134 514"/>
+          <path class="leaf-vein" d="M301 637 C359 613 422 583 469 572"/>
+          <path class="sepal" d="M300 362 C271 392 247 401 220 404 C248 369 251 344 253 322 C275 342 289 350 300 362Z"/>
+          <path class="sepal" d="M301 362 C328 390 357 400 384 399 C359 371 351 345 349 321 C330 341 316 353 301 362Z"/>
+          <path class="sepal" d="M300 367 C294 401 284 422 267 441 C268 402 259 379 249 360 C270 366 285 368 300 367Z"/>
+          <path class="sepal" d="M302 367 C311 401 327 418 345 433 C337 397 345 376 357 357 C337 365 319 369 302 367Z"/>
+        </g>
+        <g class="petals" filter="url(#soft-shadow)"></g>
+        <g class="center-curl">
+          <path d="M300 350 C282 347 278 332 288 322 C298 312 316 317 317 330 C318 342 306 349 297 343 C291 339 293 331 299 329 C304 327 307 331 305 334"/>
+          <path d="M289 344 C276 338 273 323 281 312 C286 305 294 299 302 296"/>
+          <path d="M313 344 C327 338 333 327 330 314 C329 305 323 298 316 294"/>
+        </g>
+      </svg>
+    </div>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
