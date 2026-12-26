@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170711">
+<title>Для тебя 🌹</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#13060f;color:#f7dce8;font-family:Georgia,serif}
+body{min-height:100svh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 43%,#421023 0,#230b19 42%,#10050d 100%)}
+main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:30px 14px 18px;position:relative;isolation:isolate}
+h1{font-weight:400;letter-spacing:3px;font-size:clamp(20px,4vw,28px);margin:8px 0 0;color:#f4dce8;text-shadow:0 0 16px #ff4c83}
+.rose-wrap{width:min(94vw,620px);height:min(105vw,590px);max-height:58vh;display:grid;place-items:center;position:relative}
+canvas{width:100%;height:100%;filter:drop-shadow(0 0 18px #fa174d55)}
+.code-window{width:min(94vw,620px);height:116px;border:1px solid #6d354b88;border-radius:13px;background:linear-gradient(145deg,#17151b,#100e14);box-shadow:0 12px 40px #0009,0 0 22px #d52b5a20;overflow:hidden;font-family:ui-monospace,monospace;color:#b6aab7}
+.bar{height:31px;display:flex;align-items:center;gap:7px;padding:0 13px;border-bottom:1px solid #ffffff12;color:#8e8794;font-size:12px;letter-spacing:.4px}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}.red{background:#ff5263}.yellow{background:#ffc04b}.green{background:#50c878}
+pre{margin:0;padding:10px 14px;font-size:clamp(9px,2.2vw,12px);line-height:1.65;white-space:pre-wrap;color:#c6b8c7}
+.kw{color:#e58ac0}.fn{color:#e5a06f}.num{color:#a5c8a2}.comment{color:#716b7a}
+.particle{position:absolute;border-radius:50%;background:#ff668e;box-shadow:0 0 12px 3px #ff315f77;pointer-events:none;z-index:-1}
+.hint{font:11px ui-monospace,monospace;letter-spacing:2px;color:#b77d96a8;margin-top:10px}
+@media(min-height:800px){main{padding-top:42px;padding-bottom:26px}.rose-wrap{max-height:62vh}.code-window{height:132px}}
+</style>
+</head>
+<body>
+<main>
+  <h1>для тебя <span style="color:#ff739b">|</span></h1>
+  <div class="rose-wrap"><canvas id="rose"></canvas></div>
+  <div class="code-window">
+    <div class="bar"><i class="dot red"></i><i class="dot yellow"></i><i class="dot green"></i><span style="margin-left:7px">bloom.py — main()</span></div>
+    <pre><span class="kw">def</span
